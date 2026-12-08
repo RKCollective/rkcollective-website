@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the four thoughtfully curated celebration experiences from RK Collective.">
+<title>RK Collective | Thoughtfully Curated Experiences</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="header" id="home">
+  <a class="logo" href="#home" aria-label="RK Collective home"><span>RK</span><i>Collective</i></a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <details>
+      <summary>Our Experiences</summary>
+      <div class="dropdown">
+        <a href="#signature-cart">The Signature Cart</a>
+        <a href="#movie">The Ultimate Movie Experience</a>
+        <a href="#slumber">The Slumber Party Experience</a>
+        <a href="#hair-glam">The Hair Glam Experience</a>
+      </div>
+    </details>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-label="RK Collective experiences slideshow">
+    <div class="backdrops" aria-hidden="true">
+      <div class="photo cart active"></div><div class="photo movie"></div>
+      <div class="photo slumber"></div><div class="photo glam"></div>
+    </div>
+    <div class="hero-copy">
+      <h1>Thoughtfully curated experiences.<em>Beautifully brought to life!</em></h1>
+      <a class="button" href="#contact">Inquire today</a>
+    </div>
+    <div class="controls" aria-label="Slideshow controls">
+      <button type="button" aria-label="Show The Signature Cart" aria-pressed="true"></button>
+      <button type="button" aria-label="Show The Ultimate Movie Experience" aria-pressed="false"></button>
+      <button type="button" aria-label="Show The Slumber Party Experience" aria-pressed="false"></button>
+      <button type="button" aria-label="Show The Hair Glam Experience" aria-pressed="false"></button>
+      <button class="play" type="button" aria-label="Pause slideshow">Ⅱ</button>
+    </div>
+  </section>
+  <section class="experiences" aria-labelledby="experiences-heading">
+    <h2 id="experiences-heading">Our Experiences</h2>
+    <div class="grid">
+      <article id="signature-cart"><div class="tile cart"></div><div class="card-copy"><h3>The Signature Cart</h3><p>A charming cart and a beautifully styled focal point for your celebration.</p><a href="#contact">Inquire about the cart</a></div></article>
+      <article id="movie"><div class="tile movie"></div><div class="card-copy"><h3>The Ultimate Movie Experience</h3><p>A big-screen celebration made for settling in and sharing a favourite film.</p><a href="#contact">Inquire about movie night</a></div></article>
+      <article id="slumber"><div class="tile slumber"></div><div class="card-copy"><h3>The Slumber Party Experience</h3><p>Soft textures and twinkling details set the scene for a cozy sleepover.</p><a href="#contact">Inquire about a slumber party</a></div></article>
+      <article id="hair-glam"><div class="tile glam"></div><div class="card-copy"><h3>The Hair Glam Experience</h3><p>Playful hair styling, colourful details and a little extra sparkle.</p><a href="#contact">Inquire about hair glam</a></div></article>
+    </div>
+  </section>
+  <section class="story" id="story"><h2>Our Story</h2><p>At RK Collective, we believe the details set the mood for a celebration. From movie nights and sleepovers to hair glam and the Signature Cart, each experience brings its own look and feel to time spent together.</p></section>
+  <section class="contact" id="contact"><h2>Contact</h2><p>For availability and bookings, have your preferred experience, event date, location and guest count handy.</p><p>Booking contact details are coming soon.</p></section>
+</main>
+<footer>RK Collective</footer>
+</body>
+</html>
